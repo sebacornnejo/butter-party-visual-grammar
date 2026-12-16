@@ -1,0 +1,5 @@
+# User-provided third-party reference: do not commit without permission.
+/references/private/*
+!/references/private/README.md
+.DS_Store
+__pycache__/

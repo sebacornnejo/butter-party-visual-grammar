@@ -16,3 +16,11 @@ These are authored templates based on the observed approved boat and cover, not 
 - If too dense: "Keep the subject's essential silhouette and landmarks; remove secondary detail and use two or three contextual marks only."
 - If the output contains panels: "ONE standalone scene, no guide, no captions, no reference image embedded, no panels or collage."
 - If unrecognizable: "Restore the verified subject anchors while retaining the approved sparse line and independent color treatment."
+
+## Manual-conditioned clause / Cláusula guiada por el manual
+
+EN: Select the relevant stroke and color operations from DESIGN-MANUAL.md and translate them into ordinary visual instructions. Example for a buoy: use one wavering open contour and a broken interior mark; leave white inside the float, place one turquoise water patch slightly beyond the contour, and retain a quiet background. No labels or panels. Do not pass the full design boards as scene layouts.
+
+ES: Selecciona las operaciones de trazo y color de DESIGN-MANUAL.md y tradúcelas en instrucciones visuales concretas. Ejemplo para una boya: utiliza un contorno abierto ligeramente irregular y una marca interior discontinua; deja papel blanco dentro del flotador, agrega una mancha marina turquesa que exceda un poco el contorno y conserva un fondo tranquilo. Sin etiquetas ni paneles. No uses las láminas completas como composición de una escena.
+
+For an explicitly requested design atlas / Para un manual solicitado explícitamente: organize stroke samples, autonomous patches and registration examples, selected motifs, and subject-transfer scenes in distinct modules with concise labels. Avoid embedding the original cover without authorization. Use the same rendering grammar in the examples, not the diagram's literal vector paths.

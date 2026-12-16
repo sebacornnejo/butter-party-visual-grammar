@@ -1,12 +1,8 @@
 # Butter Party Visual Grammar
 
-**ES · EN** | v1.0.0 | Reference-guided image generation skill
+**ES · EN** | v1.1.0 | Reference-guided image generation skill
 
 Una gramática visual para crear nuevas escenas a partir de una estética específica, sin copiar el contenido original. / A visual grammar for creating new scenes in a particular aesthetic without copying the original content.
-
-## Estado de publicación / Publication status
-
-La galería requiere los PNG del paquete original de la versión 1.0.0; su transferencia está pendiente. / The gallery requires the PNGs from the original v1.0.0 package; transfer is pending.
 
 ## Galería de referencia / Reference gallery
 
@@ -18,6 +14,24 @@ La galería requiere los PNG del paquete original de la versión 1.0.0; su trans
 
 Los dos últimos son recortes de láminas generadas; no son generaciones independientes ni ejemplos aprobados. / The last two are crops from generated sheets, not independent generations or approved examples.
 
+## Manual gráfico / Graphic design manual
+
+En la versión 1.1.0, las dos láminas exploratorias que el usuario valoró como páginas de un libro de diseño gráfico pasan a ser evidencia metodológica: muestran cómo se separan y recombinan trazo, color, motivos y composición. / In v1.1.0, the two exploratory boards praised by the user as graphic-design handbook pages become methodological evidence: they show how stroke, color, motifs and composition are separated and recombined.
+
+[**Abrir el manual / Open the design manual**](references/DESIGN-MANUAL.md)
+
+![Trazo / Linework](references/design-atlas/01-linework.svg)
+
+![Color autónomo / Autonomous color](references/design-atlas/02-color.svg)
+
+![Motivos y composición / Motifs and composition](references/design-atlas/03-composition.svg)
+
+Estos SVG son diagramas didácticos originales, no muestras exactas de tinta ni plantillas de dibujo. / These original SVGs are teaching diagrams, not exact ink samples or drawing templates.
+
+**Láminas raster / Raster boards:** [índice y procedencia / index and provenance](references/design-boards/README.md). Los cuatro recortes conservan el contenido visual de las láminas sin el panel de la portada. Se incorporan al directorio `references/design-boards/` mediante la carga de los archivos WebP; si no están disponibles, el manual y el atlas ya funcionan. / Four crops retain the visual content of the boards without the cover panel. Add the WebP files to `references/design-boards/`; if unavailable, the manual and atlas already work.
+
+**Jerarquía / Hierarchy:** portada (origen) → barco aprobado (calibración) → láminas (descomposición pedagógica) → otros ejemplos (transferencia). / Cover (origin) → approved boat (calibration) → boards (pedagogical decomposition) → other examples (transfer). La geometría del objeto nuevo se obtiene de una referencia independiente si es necesaria. / Use an independent geometry reference when necessary.
+
 ## Español
 
 ### Qué es
@@ -26,15 +40,17 @@ Un skill para agentes multimodales que transforma la gramática gráfica de la p
 La fórmula combina **línea fina y gestual + síntesis de formas + manchas cromáticas autónomas + mucho aire + elegancia espontánea**. No es un preset de city pop, un filtro de acuarela ni una solicitud para copiar la portada. El método conserva lo esencial del motivo nuevo y transforma el modo de dibujarlo.
 
 ### Instalación y uso
-1. Descarga o clona el repositorio cuando esté publicado. Conserva juntos `SKILL.md` y `references/` en la carpeta `butter-party-visual-grammar`.
+1. Descarga o clona el repositorio. Conserva juntos `SKILL.md` y `references/` en la carpeta `butter-party-visual-grammar`.
 2. En un agente con soporte para Agent Skills, copia la carpeta al directorio de skills que use ese agente. En otros chats multimodales, adjunta `SKILL.md`, los documentos de referencia y las dos imágenes principales; no presupongas que un agente puede leer una carpeta o generar imágenes automáticamente.
 3. Adjunta la portada que tengas autorización para usar (A), y `references/images/01-boat.png` (B). El paquete personal puede contener A en `references/private/`; la distribución pública no la incluye. Consulta las fuentes más abajo.
-4. Pide una nueva escena y, si corresponde, aporta una referencia de la geometría real. El agente debe leer las imágenes, construir el prompt, generar una escena independiente y auditarla si tiene acceso visual al resultado.
+4. Lee el manual gráfico y selecciona las operaciones de trazo y color pertinentes; consulta las láminas disponibles como apoyo. Pide una nueva escena y, si corresponde, aporta una referencia de la geometría real. El agente debe leer las imágenes, construir el prompt, generar una escena independiente y auditarla si tiene acceso visual al resultado.
 
 Ejemplo: «Usa butter-party-visual-grammar. A es la portada, B es el barco aprobado. Crea una ilustración independiente de una boya oceanográfica, conservando el lenguaje de línea, manchas cromáticas y espacio negativo. No copies la composición ni hagas una infografía».
 
 ### Contenido y límites
 - `SKILL.md`: activación y flujo operativo.
+- `references/DESIGN-MANUAL.md`: manual de diseño con operaciones visuales, jerarquía de evidencia y modos de salida.
+- `references/design-atlas/`: tres SVG didácticos; `references/design-boards/`: índice de recortes raster.
 - `references/VISUAL-GRAMMAR.md`: análisis de la línea, color, forma, atmósfera y antiejemplos.
 - `references/PROMPTS.md`: prompts reconstruidos en español e inglés y correcciones específicas.
 - `references/WORKFLOW.md`: recetas por tema, auditoría 0–12 y escenarios de evaluación.
@@ -51,15 +67,17 @@ A multimodal agent skill translating the graphic grammar of Bread & Butter's 198
 The formula combines **fine gestural lines + economical shapes + autonomous color patches + generous negative space + spontaneous elegance**. It is not a city-pop preset, a watercolor filter or an instruction to copy the album art. It preserves the new subject's identity while transforming how it is drawn.
 
 ### Installation and usage
-1. Download or clone the repository when published. Keep `SKILL.md` and `references/` together inside the `butter-party-visual-grammar` folder.
+1. Download or clone the repository. Keep `SKILL.md` and `references/` together inside the `butter-party-visual-grammar` folder.
 2. For agents supporting Agent Skills, place the folder in the agent's configured skills directory. For other multimodal chats, attach `SKILL.md`, the reference documents and the two main images; do not assume folder or image-generation support.
 3. Attach a cover image you are authorized to use (A) and `references/images/01-boat.png` (B). The personal package may contain A under `references/private/`; the public distribution excludes it. See sources below.
-4. Request a new scene and supply a subject geometry reference when needed. The agent should inspect the references, build a prompt, generate a standalone scene and audit the output when visual access is available.
+4. Read the design manual and select relevant stroke and color operations; consult available boards as supporting evidence. Request a new scene and supply a subject geometry reference when needed. The agent should inspect the references, build a prompt, generate a standalone scene and audit the output when visual access is available.
 
 Example: “Use butter-party-visual-grammar. A is the cover, B is the approved boat. Create a standalone illustration of an oceanographic buoy, preserving the linework, color patches and negative space. Do not copy the original composition or produce an infographic.”
 
 ### Contents and limitations
 - `SKILL.md`: activation and operational workflow.
+- `references/DESIGN-MANUAL.md`: graphic design manual with visual operations, evidence hierarchy and output modes.
+- `references/design-atlas/`: three teaching SVGs; `references/design-boards/`: raster crop index.
 - `references/VISUAL-GRAMMAR.md`: line, color, form, mood and negative criteria.
 - `references/PROMPTS.md`: reconstructed English and Spanish prompts and targeted revisions.
 - `references/WORKFLOW.md`: subject recipes, 0–12 qualitative rubric and evaluation scenarios.

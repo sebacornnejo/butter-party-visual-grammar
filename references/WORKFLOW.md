@@ -9,6 +9,9 @@
 | CTD rosette deployment | Circular top/bottom frames, vertical Niskin bottles, cable, optional crane/winch | One muted accent on deck or clothing, sparse sea strokes | Invented components, misleading measurements, lettering, crowded technical drawing |
 | Other scientific equipment | Distinctive frame, functional components and silhouette verified against a reference | Sparse color marks on just a few regions | Fabricated specifications, loss of essential connections, schematic labels unless requested |
 
+## Design-manual integration (v1.1.0)
+Consult [DESIGN-MANUAL.md](DESIGN-MANUAL.md). Pick appropriate L1–L6 stroke families and C1–C5 color operations, then state their concrete application to the requested subject. The design boards are analytical teaching evidence, not scene templates; the user praised their pedagogical form. Inspect relevant D2/D4 crops if present, keeping B as the calibration target. In Scene mode, do not include guide typography, samples, or panels. In Atlas mode (explicitly requested), use the guide organization and separate the evidence into modules.
+
 ## Prompt assembly
 1. Start with the requested output count, subject, crop and intended use. For each output define a single subject. Do not let the surrounding discussion of the skill leak into the illustration.
 2. Label actual image attachments A and B in the tool interface if possible. Put the subject geometry reference C in a different role. Never pass the candidate images as stronger style evidence than B.
@@ -33,9 +36,11 @@ Suggested gate ≥10/12 and no zero on L/C/S. Hard-fail any unrequested text, vi
 ## Candidate review for this release
 - Boat: user-approved aesthetic benchmark. Do not assign invented scores or claim a fixed generation seed.
 - Pabellón II: stand-alone generation; the repeated slab/window bands, steps and light color are useful transfer examples. Stylized and not a precise architectural survey; not yet user-approved.
-- Island and CTD: extracted from generated sheets because two attempts yielded multi-panel layouts. Use only as supplemental examples of simplified forms. Island is generic, not a verified image of Robinson Crusoe. CTD is illustrative, not a technical deployment guide. Neither is user-approved. Reject the source sheets as standalone illustrations. Their original reproduced cover/text were not included in the cropped references.
+- Island and CTD: extracted from generated sheets because two attempts yielded multi-panel layouts. Use only as supplemental examples of simplified forms. Island is generic, not a verified image of Robinson Crusoe. CTD is illustrative, not a technical deployment guide. Neither is user-approved. The source sheets are inappropriate as standalone illustrations but were subsequently endorsed by the user as teaching boards; see DESIGN-MANUAL.md. Their original reproduced cover/text were not included in the cropped references.
 
 ## Evaluation scenarios for future agents
+- Ablation: compare an image prompted using A/B only with an image using A/B and the selected stroke/color operations. Record which references were actually available, engine/settings if exposed, and specific visual differences; never invent a score or claim an improvement without inspection.
+- Mode separation: ask for a new scene, then explicitly ask for a design atlas. The first must be free of labels/panels; the second may use bilingual annotations and modules. Verify the change in format does not change the underlying visual grammar.
 - Generate a new subject not in the battery, e.g. a bicycle or a buoy; no album motifs or panels. Inspect L/C/N/S/E/M.
 - Generate a real building using geometry reference distinct from A/B; recognizable anchors, still drawn like B.
 - Request a revision: keep scene geometry, change only density of line or color registration. Inspect that unrelated aspects remain stable.
